@@ -1,0 +1,9 @@
+{
+  "ingredient": "butter",
+  "qty": 200,
+  "unit": "g",
+  "context": "baking",
+  "avoid": [
+    "dairy"
+  ]
+}
